@@ -14,3 +14,15 @@
 # Wskazówka: [int(x) for x in ...] poznasz później – na razie zbuduj listę pętlą for.
 
 # TODO: Twój kod poniżej
+line = input().split()
+
+numbers = []
+for x in line:
+    numbers.append(int(x))
+
+print("Pierwsze 3:", numbers[:3])
+print("Ostatnie 3:", numbers[-3:])
+print("Co drugi:", numbers[::2])
+print("Odwrócona:", numbers[::-1])
+print("Posortowana:", sorted(numbers))
+print(f"Min: {min(numbers)}, max: {max(numbers)}, suma: {sum(numbers)}")
