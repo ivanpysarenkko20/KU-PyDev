@@ -13,3 +13,11 @@
 #     (lambda dokładnie poznasz w labie 07 – na razie potraktuj ją jak przepis)
 
 # TODO: Twój kod poniżej
+words = input().split()
+
+counts = {}
+for w in words:
+    counts[w] = counts.get(w, 0) + 1
+
+for word, n in sorted(counts.items(), key=lambda pair: pair[1], reverse=True):
+    print(f"{word}: {n}")

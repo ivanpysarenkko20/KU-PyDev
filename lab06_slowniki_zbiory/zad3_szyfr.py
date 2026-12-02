@@ -14,3 +14,19 @@ ALPHABET = "abcdefghijklmnopqrstuvwxyz"
 SHIFT = 3
 
 # TODO: Twój kod poniżej
+encrypt = {}
+for i, ch in enumerate(ALPHABET):
+    encrypt[ch] = ALPHABET[(i + SHIFT) % 26]
+
+decrypt = {v: k for k, v in encrypt.items()}
+
+mode = input().strip()
+text = input().lower()
+
+table = encrypt if mode == "s" else decrypt
+
+result = ""
+for ch in text:
+    result += table.get(ch, ch)
+
+print(result)
