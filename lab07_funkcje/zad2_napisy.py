@@ -42,4 +42,4 @@ def count_vowels(text):
     for ch in text.lower():
         if ch in VOWELS:
             count += 1
-        return count    
+    return count    
