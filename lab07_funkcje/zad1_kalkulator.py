@@ -22,6 +22,8 @@ def multiply(a, b):
 
 def divide(a, b):
     """Zwraca a / b albo None, gdy b == 0."""
+    if b == 0:
+        return None
     return a / b
 
 
