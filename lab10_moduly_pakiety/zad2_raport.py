@@ -6,6 +6,7 @@ Zaimportuj funkcje z pakietu geometria (spróbuj różnych stylów importu!):
     from geometria.plaskie import circle_area
 """
 
+from geometria.plaskie import circle_area, rectangle_area, triangle_area
 
 def total_area(shapes):
     """Suma pól figur z listy krotek:
@@ -14,7 +15,18 @@ def total_area(shapes):
         ("trójkąt", a, b, c)
     Nieznane figury pomija.
     """
-    raise NotImplementedError
+    total = 0.0
+    for shape in shapes:
+        name, *args = shape
+        if name == "koło":
+            total += circle_area(*args)
+        elif name == "prostokąt":
+            total += rectangle_area(*args)
+        elif name == "trójkąt":
+            total += triangle_area(*args)
+    return total
+
+
 
 
 if __name__ == "__main__":
