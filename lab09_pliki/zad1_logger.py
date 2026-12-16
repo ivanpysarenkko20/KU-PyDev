@@ -32,4 +32,4 @@ def read_log(path):
 
 def count_entries(path):
     """Liczba wpisów w logu."""
-    return len(read_log(path))r
+    return len(read_log(path))
